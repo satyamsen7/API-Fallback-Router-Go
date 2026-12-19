@@ -1,0 +1,9 @@
+# Built binary
+apirouter
+apirouter.exe
+
+# Real upstream API keys — never commit
+providers.json
+
+# Python cache from test_router.py
+__pycache__/
